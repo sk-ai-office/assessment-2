@@ -6,7 +6,8 @@ The discovery dashboard helps government employees investigate service problems.
 
 | Start here | What you get |
 | --- | --- |
-| [Open the submission](https://assessment-v2.zaidsoomro.me/) | Visual story, discovery dashboard and three working app entry points |
+| [Open the submission website](https://assessment-v2.zaidsoomro.me/) | Visual story, discovery dashboard and three working app entry points |
+| **Video walkthrough — in progress** | Revised recording with introduction, real app interactions and closing; public watch link pending |
 | [Read the build record](docs/Build-record.pdf) | Two pages: architecture, decisions, AI use, tests and pilot considerations |
 | [Inspect the source](app/) | Current frontend, shared API, sample records and tests |
 | [Run or deploy it](docs/Setup.md) | Setup, services, dependencies and access instructions |
