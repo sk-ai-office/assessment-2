@@ -16,7 +16,7 @@
       "destination": "/api/index?route=:path*"
     },
     {
-      "source": "/((?!api/|assets/|_vercel/|analytics\\.js$|packet/|problem-discovery/).*)",
+      "source": "/((?!api/|assets/|_vercel/|analytics\\.js$|packet/|walkthrough/|problem-discovery/).*)",
       "destination": "/index.html"
     }
   ],

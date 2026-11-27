@@ -81,7 +81,8 @@ function OperationsOverview({operations, provider, applications, onNavigate}) {
   const confirmedPlacements = applications.filter(application => application.status === 'enrolled').length;
   const latestRecords = [...records].filter(recordDate).sort((a, b) => recordDate(b).localeCompare(recordDate(a)));
   const correction = records.find(record => record.status === 'changes_requested');
-  const nextAction = correction ? {tab: correction.kind === 'grant' ? 'grants' : 'reporting', title: 'A reviewer needs an update', label: 'Review requested changes', text: recordTitle(correction)} : newApplications.length ? {tab:'applications', title: `${newApplications.length} new family ${newApplications.length === 1 ? 'application' : 'applications'}`, label:'Review family applications', text:'Give families a clear next step.'} : null;
+  const intakeUnconfirmed = provider && !['accepting', 'closed'].includes(provider.availability);
+  const nextAction = correction ? {tab: correction.kind === 'grant' ? 'grants' : 'reporting', title: 'A reviewer needs an update', label: 'Review requested changes', text: recordTitle(correction)} : newApplications.length ? {tab:'applications', title: `${newApplications.length} new family ${newApplications.length === 1 ? 'application' : 'applications'}`, label:'Review family applications', text:'Give families a clear next step.'} : intakeUnconfirmed ? {tab:'provider', title:'Confirm your intake availability', label:'Set application availability', text:'Choose whether families can send applications. This does not promise a space.'} : null;
   const intake = provider?.availability === 'accepting' ? 'Accepting applications' : provider?.availability === 'closed' ? 'Waitlist closed' : 'Intake not confirmed';
   return <div className="operations-workspace">
     <div className="page-heading"><p className="service-eyebrow">PROVIDER WORKSPACE</p><h1>Your management dashboard</h1><p>{operations.providerName}</p></div>
@@ -89,8 +90,8 @@ function OperationsOverview({operations, provider, applications, onNavigate}) {
     {nextAction && <section className="next-action-card"><div><small>YOUR NEXT ACTION</small><h2>{nextAction.title}</h2><p>{nextAction.text}</p></div><Button primary onClick={() => onNavigate(nextAction.tab)}>{nextAction.label}<ArrowRight aria-hidden="true"/></Button></section>}
     <div className="operations-metrics" aria-label="Your workspace totals">
       <button onClick={() => onNavigate('applications')}><Users aria-hidden="true"/><span>Active family applications</span><strong>{activeApplications.length}</strong><small>{newApplications.length} awaiting first review<ChevronRight aria-hidden="true"/></small></button>
-      <button onClick={() => onNavigate('grants')}><Landmark aria-hidden="true"/><span>Support requests to prepare</span><strong>{grantsToDo.length}</strong><small>Your next step<ChevronRight aria-hidden="true"/></small></button>
-      <button onClick={() => onNavigate('reporting')}><FileText aria-hidden="true"/><span>Reports to prepare</span><strong>{reportsToDo.length}</strong><small>Your next step<ChevronRight aria-hidden="true"/></small></button>
+      <button onClick={() => onNavigate('grants')}><Landmark aria-hidden="true"/><span>Support requests to prepare</span><strong>{grantsToDo.length}</strong><small>View support requests<ChevronRight aria-hidden="true"/></small></button>
+      <button onClick={() => onNavigate('reporting')}><FileText aria-hidden="true"/><span>Reports to prepare</span><strong>{reportsToDo.length}</strong><small>View reporting work<ChevronRight aria-hidden="true"/></small></button>
       <div><CheckCircle2 aria-hidden="true"/><span>Confirmed placements</span><strong>{confirmedPlacements}</strong><small>From this application inbox</small></div>
     </div>
     <div className="operations-overview-grid"><section className="operations-panel"><div className="operations-section-heading"><h2>Your next actions</h2><span className="operations-quiet">Owner: provider</span></div><div className="operations-task-list">

@@ -34,13 +34,13 @@ npm run build
 
 The tests cover consent, corrections, private drafts, separate decisions, activation, role views, persistence, conflicts and HTTP behavior. They use fictional data and make no AI calls. In an environment that prohibits local listening ports, `CHILDCARE_IN_PROCESS_TESTS=1 npm test` uses the real request handler in process instead; this does not verify the network layer.
 
-The recorded development run passed 88/88 checks in that in-process mode on Node 26.4.0. The configured release runtime is Node 24. A normal Node 24 test run and the new hosted workflows remain release checks. See the [build record](Build-record.pdf) for five expected/actual cases, including failure boundaries.
+The November 27 production build passed all 88 tests on Node 24.22.3, including the normal HTTP transport, before building the site. The live provider application, Ministry correction and decision, operational activation, family consent and provider response were also exercised through the browser. See the [build record](Build-record.pdf) for five expected/actual cases, including failure boundaries.
 
 After deployment, the optional scripts `scripts/verify-live.mjs` and `scripts/verify-operations-live.mjs` accept the verified HTTPS origin as their argument. They create isolated fictional workspaces and exercise actual backend requests. They do not bypass deployment protection or call AI.
 
 ## Hosted setup
 
-Import this repository in Vercel with **Root Directory: `app`**. The included configuration builds Vite, runs the tests, and routes `/api` to the Node function.
+Import this repository in Vercel with **Root Directory: `app`**. The included configuration runs the tests, builds Vite, and routes `/api` to the Node function. The existing `assessment-2` project is connected to this repository: production deployments identify their source commit, replacing the earlier manual ZIP deployment process.
 
 For persistence, connect the approved Neon database and provide `DATABASE_URL` privately to the server. For a new database, run `npm run db:setup` once from `app`; this creates the required tables. Keep existing schema/data when connecting the existing demo database. Never commit environment files or put secrets in `VITE_` variables.
 

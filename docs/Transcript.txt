@@ -1,0 +1,27 @@
+Hi, I’m Zaid Soomro. I wanted this assessment to be a concrete starting point for a government service: something people could try, inspect, and develop into a pilot.
+
+There are two parts: discover a problem worth investigating, then build a complete example solution.
+
+This discovery dashboard is for government employees. Search a concern, filter by ministry or source, and open the evidence. Twenty-eight topics and eighty records describe the collected sample, not provincial prevalence.
+
+Childcare access had nine evidence records, the most for one topic. I had also heard the frustration firsthand from families and providers. Software cannot create spaces, but it can make the process clearer.
+
+Let’s follow a provider through two stages: before approval, then operating care. Provider, Ministry and Family each have a separate app on the same backend.
+
+Alex prepares an application for the fictional Meadow and Pine, saves progress, reviews the answers, and submits. Ministry receives that submitted copy.
+
+Now a difficult case: one answer needs correction. The reviewer identifies the issue. Alex sees what to change, edits the answer, and saves privately. Saving does not send the correction. Alex must resubmit. Ministry then sees the revised version, while the earlier submission stays in the history.
+
+Review and approval are separate actions. A human reviewer records the decision. Approval alone does not open intake.
+
+In the operational stage, Alex confirms readiness, then chooses to accept family applications. The provider dashboard brings intake, listing details and sample reporting work together, with clear next actions.
+
+Now Morgan joins from the Family app. Morgan searches for Meadow, checks its details, reviews Avery’s application, and consents before sharing. Accepting applications does not promise an available space.
+
+Alex sees the same application, updates its status and writes the next step. Morgan sees that saved response in the application history. Families can also describe a concern, review the summary and choose whether to share it with Ministry.
+
+ChatGPT and Codex helped structure, implement and check the prototype. The build record includes a corrected AI suggestion and five expected-versus-actual test cases. Conventional rules enforce consent, private drafts and version checks. Runtime AI is optional and cannot submit or approve.
+
+These workflows use fictional records. Demo roles are not production authentication, and the prototype issues no real licences or funding. A pilot needs a service owner, user testing, approved hosting, identity, privacy and security review, and support.
+
+The submission page links the working apps, GitHub source, setup instructions and two-page build record. Thank you for reviewing my work. My goal is less repeat entry, clearer next steps and less avoidable rework.

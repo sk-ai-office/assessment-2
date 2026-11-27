@@ -2,17 +2,19 @@
 
 **From public evidence to a working childcare service.**
 
-The discovery dashboard helps government employees investigate service problems. The childcare story follows a provider from application and Ministry review into operations, family intake and a shared response. Family, Provider and Ministry have separate apps on one backend.
+[**Open the submission**](https://assessment-v2.zaidsoomro.me/) · [**Watch the 3-minute walkthrough**](https://assessment-v2.zaidsoomro.me/#watch)
 
-| Start here | What you get |
+[![Watch the narrated walkthrough](app/public/walkthrough/poster.png)](https://assessment-v2.zaidsoomro.me/#watch)
+
+| Review | What you get |
 | --- | --- |
-| [Open the submission website](https://assessment-v2.zaidsoomro.me/) | Visual story, discovery dashboard and three working app entry points |
-| **Video walkthrough — in progress** | Revised recording with introduction, real app interactions and closing; public watch link pending |
-| [Read the build record](docs/Build-record.pdf) | Two pages: architecture, decisions, AI use, tests and pilot considerations |
-| [Inspect the source](app/) | Current frontend, shared API, sample records and tests |
-| [Run or deploy it](docs/Setup.md) | Setup, services, dependencies and access instructions |
+| [Submission website](https://assessment-v2.zaidsoomro.me/) | Government discovery dashboard and three connected childcare apps |
+| [Video walkthrough](https://assessment-v2.zaidsoomro.me/#watch) | 3:08 · Real app interactions, narration and English captions · [Download MP4](https://assessment-v2.zaidsoomro.me/walkthrough/submission-walkthrough.mp4) |
+| [Build record](docs/Build-record.pdf) | Two pages: architecture, decisions, AI use, tests and pilot boundaries |
+| [Source code](app/) | Frontend, shared API, sample records and automated tests |
+| [Setup instructions](docs/Setup.md) | Run locally or deploy; dependencies and service access |
 
-**Release status:** the revised video and hosted-service verification are still in progress. This repository is the current implementation; it is not yet marked submission-ready.
+The story starts with public evidence, then follows a provider through application, Ministry review and operations. A family applies; the provider responds; the family sees the same saved result. Family, Provider and Ministry have separate apps on one backend.
 
 ## Run locally
 
@@ -26,5 +28,7 @@ npm start
 ```
 
 Open http://127.0.0.1:4185. Run `npm test` for the automated checks.
+
+**Verification:** 88 automated tests passed in the Node 24 production build. The provider correction, separate approval, activation and family/provider handoff were also exercised in the live browser.
 
 Use fictional information only. Demo roles are not production authentication. Runtime AI is optional; the normal workflow works without it.

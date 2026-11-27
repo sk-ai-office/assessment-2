@@ -82,7 +82,7 @@ function StepProgress({ status }) {
   }[status] ?? 0;
   return (
     <ol className="license-steps" aria-label="Application progress">
-      {['Prepare application', 'Form review', 'Decision', 'Provider setup'].map((label, index) => (
+      {['Prepare application', 'Form review', 'Decision', 'Workspace created'].map((label, index) => (
         <li key={label} className={position > index ? 'complete' : position === index ? 'current' : ''} aria-current={position === index ? 'step' : undefined}>
           <span className="license-step-number" aria-hidden="true">{position > index ? <Check /> : index + 1}</span>
           <span>{label}{position > index && <span className="sr-only"> — complete</span>}</span>
