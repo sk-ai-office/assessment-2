@@ -88,7 +88,8 @@ export default function App({audience = 'family'}) {
     let live = true;
     (async () => {
       try {
-        const initial = await api('/demo/start', {method: 'POST', body: {acknowledged: true, scenario: 'connected'}, headers: {'X-Demo-Account': 'family-morgan'}});
+        const scenario = new URLSearchParams(window.location.search).get('scenario') === 'application' ? 'application' : 'connected';
+        const initial = await api('/demo/start', {method: 'POST', body: {acknowledged: true, scenario}, headers: {'X-Demo-Account': 'family-morgan'}});
         const destination = entryFor(audience, new URLSearchParams(window.location.search).get('screen'), initial);
         const value = destination.accountId === 'family-morgan' ? initial : await api('/demo/session', {method: 'POST', body: {accountId: destination.accountId}, headers: {'X-Demo-Account': 'family-morgan'}});
         if (live) { acceptWorkspace(value); setTab(destination.tab); }

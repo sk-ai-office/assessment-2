@@ -1,0 +1,17 @@
+/* Keep the original dashboard and all its controls. Adapt only its presentation frame. */
+.masthead a{color:inherit;text-decoration:none}.masthead{gap:16px;flex-wrap:wrap}
+.masthead>span{font-size:13px;color:#53675f}
+.embedded .page{max-width:none;padding:22px 24px}
+.embedded .masthead,.embedded footer{display:none}
+.embedded .intro{margin-top:0;padding-top:0}
+.embedded .intro h1{font-size:30px;letter-spacing:-.7px}
+.embedded .intro>p{font-size:14px;margin-bottom:12px}
+.embedded .snapshot{font-size:12px}
+.embedded .tabs{margin-top:18px}
+.embedded .filters{gap:8px}
+.embedded .filters input,.embedded .filters select{font-size:13px;min-height:44px}
+.embedded .filter-line{gap:12px;flex-wrap:wrap}
+.embedded .chips{flex-wrap:wrap}
+.embedded .chips button{min-height:40px}
+.embedded .issue-toggle{padding:18px 12px}
+@media(max-width:650px){.embedded .page{padding:18px 14px}.embedded .filters{grid-template-columns:1fr 1fr}.embedded .filters .search{grid-column:1/-1}.embedded .intro h1{font-size:26px}.masthead>span{width:100%}}

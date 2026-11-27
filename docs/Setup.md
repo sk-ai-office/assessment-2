@@ -13,7 +13,7 @@ npm start
 
 Open http://127.0.0.1:4185. No account, key or database is needed locally. Records are stored in memory and reset when the server stops.
 
-The root is the submission story. `/discovery` is for government employees. `/walkthrough` follows the provider's journey. `/family`, `/provider` and `/ministry` are separate apps connected to the same API and workspace.
+The root is the submission story, with working discovery and childcare apps embedded beside the explanation. The original discovery dashboard retains ministry, platform and AI/service filters, three sort orders, research tabs, sharing and exports. `/discovery` is for government employees. `/walkthrough` follows the provider's journey. `/family`, `/provider` and `/ministry` are separate apps connected to the same API and workspace.
 
 ## Follow the story
 

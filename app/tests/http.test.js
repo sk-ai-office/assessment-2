@@ -574,8 +574,14 @@ test('HTTP request verification rejects cross-site, malformed and oversized writ
   assert.equal((await request('/api/saved', {
     cookie, method: 'PUT', requestId: null, body: { providerId: 'demo-sprouts', saved: true },
   })).status, 400);
+  const secureStart = await request('/api/demo/start', {
+    method: 'POST', body: { acknowledged: true }, headers: { 'X-Forwarded-Proto': 'https' },
+  });
+  assert.equal(secureStart.status, 201);
+  const secureCookie = secureStart.headers.get('set-cookie').split(';')[0];
+  assert.match(secureCookie, /^__Host-/);
   const sameOrigin = await request('/api/saved', {
-    cookie, method: 'PUT', body: { providerId: 'demo-sprouts', saved: true },
+    cookie: secureCookie, method: 'PUT', body: { providerId: 'demo-sprouts', saved: true },
     // Model the HTTPS proxy explicitly so this fixture also works in Vercel CI.
     headers: { Origin: base.replace('http:', 'https:'), 'X-Forwarded-Proto': 'https' },
   });
@@ -583,7 +589,7 @@ test('HTTP request verification rejects cross-site, malformed and oversized writ
   assert.equal(sameOrigin.headers.get('cache-control'), 'no-store');
   assert.equal(sameOrigin.headers.get('x-content-type-options'), 'nosniff');
   assert.equal((await request('/api/saved', {
-    cookie, method: 'PUT', body: { providerId: 'demo-sprouts', saved: false },
+    cookie: secureCookie, method: 'PUT', body: { providerId: 'demo-sprouts', saved: false },
     headers: { Origin: base, 'X-Forwarded-Proto': 'https' },
   })).status, 403, 'An HTTP Origin must not be accepted behind an HTTPS proxy');
 });
