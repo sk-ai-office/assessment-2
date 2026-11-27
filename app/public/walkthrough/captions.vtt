@@ -1,49 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.600
-Hi, I’m Zaid Soomro. I wanted this assessment to be a
+00:00:00.000 --> 00:00:02.080
+Hi, I’m Zaid Soomro.
 
-00:00:03.680 --> 00:00:08.160
-concrete starting point for a government service: something people could try,
+00:00:02.160 --> 00:00:04.640
+I wanted this assessment to be a concrete starting
+
+00:00:04.760 --> 00:00:08.160
+point for a government service: something people could try,
 
 00:00:08.480 --> 00:00:10.760
 inspect, and develop into a pilot.
 
-00:00:11.040 --> 00:00:15.680
-There are two parts: discover a problem worth investigating, then build
+00:00:11.040 --> 00:00:14.880
+There are two parts: discover a problem worth investigating,
 
-00:00:15.760 --> 00:00:21.360
-a complete example solution. This discovery dashboard is for government employees.
+00:00:14.960 --> 00:00:17.880
+then build a complete example solution.
 
-00:00:21.680 --> 00:00:25.480
-Search a concern, filter by ministry or source, and open the
+00:00:18.240 --> 00:00:21.360
+This discovery dashboard is for government employees.
 
-00:00:25.520 --> 00:00:30.880
-evidence. Twenty-eight topics and eighty records describe the collected sample, not
+00:00:21.680 --> 00:00:25.040
+Search a concern, filter by ministry or source, and
 
-00:00:30.960 --> 00:00:35.920
-provincial prevalence. Childcare access had nine evidence records, the most for
+00:00:25.120 --> 00:00:26.360
+open the evidence.
 
-00:00:36.000 --> 00:00:40.080
-one topic. I had also heard the frustration firsthand from families
+00:00:26.640 --> 00:00:29.680
+Twenty-eight topics and eighty records describe the collected
 
-00:00:40.120 --> 00:00:44.640
-and providers. Software cannot create spaces, but it can make the
+00:00:29.840 --> 00:00:32.280
+sample, not provincial prevalence.
 
-00:00:44.880 --> 00:00:49.840
-process clearer. Let’s follow a provider through two stages: before approval,
+00:00:32.560 --> 00:00:35.920
+Childcare access had nine evidence records, the most for
 
-00:00:49.920 --> 00:00:54.400
-then operating care. Provider, Ministry and Family each have a separate
+00:00:36.000 --> 00:00:36.720
+one topic.
 
-00:00:54.560 --> 00:00:56.320
-app on the same backend.
+00:00:37.120 --> 00:00:40.080
+I had also heard the frustration firsthand from families
 
-00:00:56.520 --> 00:01:00.320
-Alex prepares an application for the fictional Meadow and Pine, saves
+00:00:40.120 --> 00:00:41.200
+and providers.
 
-00:01:00.400 --> 00:01:03.760
-progress, reviews the answers, and submits.
+00:00:41.520 --> 00:00:44.640
+Software cannot create spaces, but it can make the
+
+00:00:44.880 --> 00:00:46.080
+process clearer.
+
+00:00:46.160 --> 00:00:49.840
+Let’s follow a provider through two stages: before approval,
+
+00:00:49.920 --> 00:00:51.520
+then operating care.
+
+00:00:51.800 --> 00:00:54.720
+Provider, Ministry and Family each have a separate app
+
+00:00:54.760 --> 00:00:56.320
+on the same backend.
+
+00:00:56.520 --> 00:00:59.200
+Alex prepares an application for the fictional Meadow and
+
+00:00:59.280 --> 00:01:03.760
+Pine, saves progress, reviews the answers, and submits.
 
 00:01:03.840 --> 00:01:06.480
 Ministry receives that submitted copy.
@@ -54,17 +78,23 @@ Now a difficult case: one answer needs correction.
 00:01:10.040 --> 00:01:12.080
 The reviewer identifies the issue.
 
-00:01:12.320 --> 00:01:16.600
-Alex sees what to change, edits the answer, and saves privately.
+00:01:12.320 --> 00:01:15.200
+Alex sees what to change, edits the answer, and
+
+00:01:15.360 --> 00:01:16.600
+saves privately.
 
 00:01:16.880 --> 00:01:19.080
 Saving does not send the correction.
 
-00:01:19.280 --> 00:01:23.840
-Alex must resubmit. Ministry then sees the revised version, while the
+00:01:19.280 --> 00:01:20.960
+Alex must resubmit.
 
-00:01:23.920 --> 00:01:25.840
-earlier submission stays in the history.
+00:01:21.200 --> 00:01:24.160
+Ministry then sees the revised version, while the earlier
+
+00:01:24.240 --> 00:01:25.840
+submission stays in the history.
 
 00:01:26.320 --> 00:01:28.920
 Review and approval are separate actions.
@@ -75,11 +105,14 @@ A human reviewer records the decision.
 00:01:31.680 --> 00:01:34.440
 Approval alone does not open intake.
 
-00:01:34.720 --> 00:01:39.040
-In the operational stage, Alex confirms readiness, then chooses to accept
+00:01:34.720 --> 00:01:38.480
+In the operational stage, Alex confirms readiness, then chooses
 
-00:01:39.120 --> 00:01:44.480
-family applications. The provider dashboard brings intake, listing details and sample
+00:01:38.560 --> 00:01:40.320
+to accept family applications.
+
+00:01:40.800 --> 00:01:44.480
+The provider dashboard brings intake, listing details and sample
 
 00:01:44.560 --> 00:01:48.000
 reporting work together, with clear next actions.
@@ -87,32 +120,47 @@ reporting work together, with clear next actions.
 00:01:48.080 --> 00:01:50.400
 Now Morgan joins from the Family app.
 
-00:01:50.440 --> 00:01:55.360
-Morgan searches for Meadow, checks its details, reviews Avery’s application, and
+00:01:50.440 --> 00:01:54.240
+Morgan searches for Meadow, checks its details, reviews Avery’s
 
-00:01:55.440 --> 00:02:01.040
-consents before sharing. Accepting applications does not promise an available space.
+00:01:54.560 --> 00:01:57.200
+application, and consents before sharing.
 
-00:02:01.240 --> 00:02:04.880
-Alex sees the same application, updates its status and writes the
+00:01:57.400 --> 00:02:01.040
+Accepting applications does not promise an available space.
 
-00:02:04.960 --> 00:02:09.520
-next step. Morgan sees that saved response in the application history.
+00:02:01.240 --> 00:02:04.480
+Alex sees the same application, updates its status and
 
-00:02:09.600 --> 00:02:13.440
-Families can also describe a concern, review the summary and choose
+00:02:04.640 --> 00:02:06.000
+writes the next step.
 
-00:02:13.560 --> 00:02:15.160
-whether to share it with Ministry.
+00:02:06.080 --> 00:02:09.520
+Morgan sees that saved response in the application history.
 
-00:02:15.440 --> 00:02:20.320
-ChatGPT and Codex helped structure, implement and check the prototype.
+00:02:09.600 --> 00:02:12.880
+Families can also describe a concern, review the summary
 
-00:02:20.360 --> 00:02:25.360
-The build record includes a corrected AI suggestion and five expected-versus-actual
+00:02:12.960 --> 00:02:15.160
+and choose whether to share it with Ministry.
 
-00:02:25.440 --> 00:02:31.120
-test cases. Conventional rules enforce consent, private drafts and version checks.
+00:02:15.440 --> 00:02:19.200
+ChatGPT and Codex helped structure, implement and check the
+
+00:02:19.280 --> 00:02:20.320
+prototype.
+
+00:02:20.360 --> 00:02:23.360
+The build record includes a corrected AI suggestion and
+
+00:02:23.520 --> 00:02:26.440
+five expected-versus-actual test cases.
+
+00:02:26.640 --> 00:02:30.400
+Conventional rules enforce consent, private drafts and version
+
+00:02:30.480 --> 00:02:31.120
+checks.
 
 00:02:31.360 --> 00:02:35.360
 Runtime AI is optional and cannot submit or approve.
@@ -120,24 +168,30 @@ Runtime AI is optional and cannot submit or approve.
 00:02:35.440 --> 00:02:37.600
 These workflows use fictional records.
 
-00:02:37.680 --> 00:02:41.920
-Demo roles are not production authentication, and the prototype issues no
+00:02:37.680 --> 00:02:41.280
+Demo roles are not production authentication, and the prototype
 
-00:02:42.000 --> 00:02:46.240
-real licences or funding. A pilot needs a service owner, user
+00:02:41.360 --> 00:02:44.160
+issues no real licences or funding.
 
-00:02:46.400 --> 00:02:52.080
-testing, approved hosting, identity, privacy and security review, and support.
+00:02:44.240 --> 00:02:47.520
+A pilot needs a service owner, user testing, approved
 
-00:02:52.320 --> 00:02:56.720
-The submission page links the working apps, GitHub source, setup instructions
+00:02:47.680 --> 00:02:52.080
+hosting, identity, privacy and security review, and support.
 
-00:02:56.880 --> 00:03:00.800
-and two-page build record. Thank you for reviewing my work.
+00:02:52.320 --> 00:02:55.760
+The submission page links the working apps, GitHub source,
 
-00:03:00.880 --> 00:03:04.640
-My goal is less repeat entry, clearer next steps and less
+00:02:55.920 --> 00:02:58.800
+setup instructions and two-page build record.
 
-00:03:04.720 --> 00:03:06.000
-avoidable rework.
+00:02:58.920 --> 00:03:00.800
+Thank you for reviewing my work.
+
+00:03:00.880 --> 00:03:04.000
+My goal is less repeat entry, clearer next steps
+
+00:03:04.240 --> 00:03:06.000
+and less avoidable rework.
 

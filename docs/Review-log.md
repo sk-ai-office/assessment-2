@@ -71,6 +71,6 @@ The original assessment URL remains the dated version. The revised deployment is
 | 47 | Family/provider handoff | Searched Meadow, reviewed and consented, submitted, replied as provider and checked family history | Same saved response visible to both roles; concern preview also completed |
 | 48 | Provider next step | Unconfirmed intake had no primary next action; added availability confirmation after correction/new-application priorities | Code and production build checked; renamed completed licensing stage “Workspace created” |
 | 49 | Video legibility | Replaced screenshot montage with real motion clips, removed browser chrome and retained native app pixels | 1440×1080 export, 30fps, 3:08; full decode passes; 30 checkpoint frames inspected; narration and timed captions |
-| 50 | Reviewer effort | Added a watch link, chapter buttons, caption track, transcript, direct setup link and concise README | Build and eight source/render checks pass; hosted playback is the final release check |
+| 50 | Reviewer effort | Added a watch link, chapter buttons, caption track, transcript, direct setup link and concise README | Build and eight source/render checks pass; hosted video playback, chapter seeking, English captions and 390px responsive layout verified. Production 47d3ef2 passed 88/88 tests |
 
 These are 50 focused review passes, not 50 full product redesigns or independent user studies. Representative-user, assistive-technology and measured task-effort testing remain pilot work.
